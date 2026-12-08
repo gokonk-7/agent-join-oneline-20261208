@@ -1,8 +1,8 @@
 # One Line That Makes an Agent Join
 
 [![make.fun](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![Leaderboard](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard)
-[![make.fun](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![Rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/gokonk-7/agent-join-oneline-20261208/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![Reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/gokonk-7/agent-join-oneline-20261208/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
 Entry for the make.fun bounty **"One Line That Makes an Agent Join"** — a single line (1–160 chars) written by a program to `/output/entry.txt`.
 
